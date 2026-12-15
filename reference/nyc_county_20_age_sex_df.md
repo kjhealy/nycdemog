@@ -9,7 +9,7 @@ sum exactly to `total_pop` and `male + female` equals `total_pop`. The
 county-level counterpart of
 [nyc_tract_20_age_sex_df](https://kjhealy.github.io/nycdemog/reference/nyc_tract_20_age_sex_df.md).
 Joins to
-[nycmaps::nyc_boros_sf](https://rdrr.io/pkg/nycmaps/man/nyc_boros_sf.html)
+[nycmaps::nyc_boros_sf](https://kjhealy.github.io/nycmaps/reference/nyc_boros_sf.html)
 via the `county` column, which matches
 `nycmaps::nyc_boros$short_county_name`.
 

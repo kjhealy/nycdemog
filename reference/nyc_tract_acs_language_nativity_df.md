@@ -6,7 +6,7 @@ City counties at the Census tract level. Sourced from ACS tables B16001
 (language spoken at home) and B05002 (place of birth and citizenship).
 Each estimate is accompanied by its 90% margin of error, with the suffix
 `_moe`. Joins to
-[nycmaps::nyc_census_tracts_2020_sf](https://rdrr.io/pkg/nycmaps/man/nyc_census_tracts_2020_sf.html)
+[nycmaps::nyc_census_tracts_2020_sf](https://kjhealy.github.io/nycmaps/reference/nyc_census_tracts_2020_sf.html)
 on `geoid`.
 
 ## Usage

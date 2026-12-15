@@ -6,7 +6,7 @@ tract level. Sourced from ACS table B03002 ("Hispanic or Latino origin
 by race"), with `B03002_001` as the population denominator. Each
 estimate is accompanied by its 90% margin of error, with the suffix
 `_moe`. Joins to
-[nycmaps::nyc_census_tracts_2020_sf](https://rdrr.io/pkg/nycmaps/man/nyc_census_tracts_2020_sf.html)
+[nycmaps::nyc_census_tracts_2020_sf](https://kjhealy.github.io/nycmaps/reference/nyc_census_tracts_2020_sf.html)
 on `geoid`.
 
 ## Usage

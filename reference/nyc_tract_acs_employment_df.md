@@ -5,7 +5,7 @@ Survey 5-year release for the five New York City counties at the Census
 tract level. Sourced from ACS table B23025 ("Employment status for the
 population 16 years and over"). Each estimate is accompanied by its 90%
 margin of error, with the suffix `_moe`. Joins to
-[nycmaps::nyc_census_tracts_2020_sf](https://rdrr.io/pkg/nycmaps/man/nyc_census_tracts_2020_sf.html)
+[nycmaps::nyc_census_tracts_2020_sf](https://kjhealy.github.io/nycmaps/reference/nyc_census_tracts_2020_sf.html)
 on `geoid`.
 
 ## Usage

@@ -5,7 +5,7 @@ Census tract level. Sourced from the 2020 Decennial Census Demographic
 and Housing Characteristics (DHC) file, table P16 ("Household type").
 The family / non-family split sums exactly to `total_households`. Joins
 to
-[nycmaps::nyc_census_tracts_2020_sf](https://rdrr.io/pkg/nycmaps/man/nyc_census_tracts_2020_sf.html)
+[nycmaps::nyc_census_tracts_2020_sf](https://kjhealy.github.io/nycmaps/reference/nyc_census_tracts_2020_sf.html)
 on `geoid`.
 
 ## Usage

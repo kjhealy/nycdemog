@@ -4,7 +4,7 @@ Income, poverty, and inequality estimates from the 2020-2024 American
 Community Survey 5-year release for the five New York City counties at
 the Census tract level. Each estimate is accompanied by its 90% margin
 of error, with the suffix `_moe`. Joins to
-[nycmaps::nyc_census_tracts_2020_sf](https://rdrr.io/pkg/nycmaps/man/nyc_census_tracts_2020_sf.html)
+[nycmaps::nyc_census_tracts_2020_sf](https://kjhealy.github.io/nycmaps/reference/nyc_census_tracts_2020_sf.html)
 on `geoid`.
 
 ## Usage

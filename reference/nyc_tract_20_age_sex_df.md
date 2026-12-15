@@ -7,7 +7,7 @@ table P12 ("Sex by age for selected age categories"). Each age bin is
 the sum of the corresponding male and female detail categories from P12,
 so the bins sum exactly to `total_pop` and `male + female` equals
 `total_pop`. Joins to
-[nycmaps::nyc_census_tracts_2020_sf](https://rdrr.io/pkg/nycmaps/man/nyc_census_tracts_2020_sf.html)
+[nycmaps::nyc_census_tracts_2020_sf](https://kjhealy.github.io/nycmaps/reference/nyc_census_tracts_2020_sf.html)
 on `geoid`.
 
 ## Usage

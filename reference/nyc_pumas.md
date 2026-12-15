@@ -5,7 +5,7 @@ borough (as a county name, matching the convention used elsewhere in
 this package) they fall in. NYC has 55 PUMAs in both the 2010 and 2020
 vintages; the borough assignment was derived from a largest- overlap
 spatial join between `nycmaps::nyc_pumas_*_sf` and
-[`nycmaps::nyc_boros_sf`](https://rdrr.io/pkg/nycmaps/man/nyc_boros_sf.html)
+[`nycmaps::nyc_boros_sf`](https://kjhealy.github.io/nycmaps/reference/nyc_boros_sf.html)
 and hard-coded into the package.
 
 ## Usage

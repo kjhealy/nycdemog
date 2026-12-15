@@ -8,7 +8,7 @@ estimate is accompanied by its 90% margin of error, with the suffix
 `_moe`. The county-level counterpart of
 [nyc_tract_acs_language_nativity_df](https://kjhealy.github.io/nycdemog/reference/nyc_tract_acs_language_nativity_df.md).
 Joins to
-[nycmaps::nyc_boros_sf](https://rdrr.io/pkg/nycmaps/man/nyc_boros_sf.html)
+[nycmaps::nyc_boros_sf](https://kjhealy.github.io/nycmaps/reference/nyc_boros_sf.html)
 via the `county` column, which matches
 `nycmaps::nyc_boros$short_county_name`.
 

@@ -3,7 +3,7 @@
 Population counts for the five New York City counties at the 2020 Census
 block level, broken down by race and Hispanic origin. Sourced from the
 2020 Decennial Census PL 94-171 redistricting summary file. Joins to
-[nycmaps::nyc_census_blocks_2020_sf](https://rdrr.io/pkg/nycmaps/man/nyc_census_blocks_2020_sf.html)
+[nycmaps::nyc_census_blocks_2020_sf](https://kjhealy.github.io/nycmaps/reference/nyc_census_blocks_2020_sf.html)
 on `geoid`.
 
 ## Usage

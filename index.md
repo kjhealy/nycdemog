@@ -12,7 +12,7 @@ make NYC-only queries against the Census API.
 The tract- and block-level datasets join 1:1 to corresponding `sf`
 objects in the [nycmaps](https://github.com/kjhealy/nycmaps) package, on
 the `geoid` column. The county-level datasets join to
-[`nycmaps::nyc_boros_sf`](https://rdrr.io/pkg/nycmaps/man/nyc_boros_sf.html)
+[`nycmaps::nyc_boros_sf`](https://kjhealy.github.io/nycmaps/reference/nyc_boros_sf.html)
 on the `county` column, which matches
 `nycmaps::nyc_boros$short_county_name`.
 
@@ -143,7 +143,7 @@ load_nyc_variables(2020, "dhc")
 
 Every stored tract- or block-level tibble joins on `geoid` to the
 matching `sf` object in `nycmaps`; the county-level tibbles join to
-[`nycmaps::nyc_boros_sf`](https://rdrr.io/pkg/nycmaps/man/nyc_boros_sf.html)
+[`nycmaps::nyc_boros_sf`](https://kjhealy.github.io/nycmaps/reference/nyc_boros_sf.html)
 on `county`. Mapping median household income across NYC tracts:
 
 ``` r
